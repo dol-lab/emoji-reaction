@@ -456,7 +456,8 @@
 
 	& .item-container {
 		display: grid;
-		grid-template-columns: repeat(4, 1fr);
+		/* Six: the default emojis come in themed groups of six. */
+		grid-template-columns: repeat(6, 1fr);
 		gap: 2px;
 	}
 

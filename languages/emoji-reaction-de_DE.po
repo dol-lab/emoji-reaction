@@ -248,3 +248,27 @@ msgstr "Deine Reaktion %s entfernen"
 #: public/class-emoji-reaction-public.php
 msgid "Close"
 msgstr "Schließen"
+
+msgid "party popper"
+msgstr "Konfetti"
+
+msgid "idea"
+msgstr "Idee"
+
+msgid "cup of tea"
+msgstr "Tasse Tee"
+
+msgid "mending heart"
+msgstr "heilendes Herz"
+
+msgid "mind blown"
+msgstr "explodierender Kopf"
+
+msgid "eyes"
+msgstr "Augen"
+
+msgid "raised hand"
+msgstr "erhobene Hand"
+
+msgid "four leaf clover"
+msgstr "Kleeblatt"

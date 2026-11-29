@@ -25,7 +25,7 @@ Markup inserted after the page loaded needs nothing from the host: the buttons c
 
 ---
 
-To change the default set of emojis (👍, ❤️, 🙏) add the filter `emoji_reaction_emojis`.
+To change the default set of emojis (24 of them, see `Emoji_Reaction::get_default_emojis()`) add the filter `emoji_reaction_emojis`. The picker is a grid of six columns, so a set in multiples of six fills its rows.
 
 Example:
 

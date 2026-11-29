@@ -247,19 +247,31 @@ class Emoji_Reaction {
 	 * @return   array    Default emojis used in the plugin.
 	 */
 	public static function get_default_emojis(): array {
+		// Groups of six, one per row of the picker's grid (`.emoji-reaction-picker` in the stylesheet).
 		return array(
 			array( '👍', __( 'thumbs up', 'emoji-reaction' ) ),
-			array( '👎', __( 'thumbs down', 'emoji-reaction' ) ),
 			array( '❤️', __( 'heart', 'emoji-reaction' ) ),
 			array( '😂', __( 'laugh', 'emoji-reaction' ) ),
 			array( '😮', __( 'surprised', 'emoji-reaction' ) ),
-			array( '🤔', __( 'thinking face', 'emoji-reaction' ) ),
 			array( '😢', __( 'sad face', 'emoji-reaction' ) ),
-			array( '👏', __( 'clapping hands', 'emoji-reaction' ) ),
+			array( '👎', __( 'thumbs down', 'emoji-reaction' ) ),
+
+			array( '🤔', __( 'thinking face', 'emoji-reaction' ) ),
+			array( '💡', __( 'idea', 'emoji-reaction' ) ),
+			array( '🤯', __( 'mind blown', 'emoji-reaction' ) ),
+			array( '👀', __( 'eyes', 'emoji-reaction' ) ),
+			array( '🙋', __( 'raised hand', 'emoji-reaction' ) ),
 			array( '🙏', __( 'folded hands', 'emoji-reaction' ) ),
+
+			array( '👏', __( 'clapping hands', 'emoji-reaction' ) ),
 			array( '🔥', __( 'fire', 'emoji-reaction' ) ),
 			array( '✨', __( 'sparkles', 'emoji-reaction' ) ),
 			array( '💯', __( 'hundred points', 'emoji-reaction' ) ),
+			array( '🎉', __( 'party popper', 'emoji-reaction' ) ),
+			array( '🍀', __( 'four leaf clover', 'emoji-reaction' ) ),
+
+			array( '❤️‍🩹', __( 'mending heart', 'emoji-reaction' ) ),
+			array( '🍵', __( 'cup of tea', 'emoji-reaction' ) ),
 			array( '🍎', __( 'apple', 'emoji-reaction' ) ),
 			array( '🍊', __( 'orange', 'emoji-reaction' ) ),
 			array( '🍓', __( 'strawberry', 'emoji-reaction' ) ),
