@@ -491,7 +491,7 @@ class Emoji_Reaction_Public {
 		// Check user permissions for the object (if NOT unliking)
 		$can_react = $this->user_can_react_to_object( $object_id, $object_type );
 		if ( 'true' !== $unlike && ! $can_react ) {
-			wp_send_json_error( array( 'message' => esc_html__( 'Sorry, you do not have permission to react to this content.' ) ), 403 );
+			wp_send_json_error( array( 'message' => esc_html__( 'Sorry, you do not have permission to react to this content.', 'emoji-reaction' ) ), 403 );
 		}
 
 		$state = 'true' === $unlike ? 'unliked' : 'liked';

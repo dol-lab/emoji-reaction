@@ -17,13 +17,11 @@ msgstr ""
 
 #. Description of the plugin
 msgid "Adds emoji reactions to posts and comments by logged in users."
-msgstr ""
-"Fügt Emoji-Reaktionen zu Beiträgen und Kommentaren von eingeloggten Nutzern "
-"hinzu."
+msgstr "Ermöglicht angemeldeten Personen Emoji-Reaktionen auf Beiträge und Kommentare."
 
 #: public/class-emoji-reaction-public.php:635
 msgid "Anonymous"
-msgstr "Anonymus"
+msgstr "Anonym"
 
 #: includes/class-emoji-reaction.php:237
 msgid "apple"
@@ -33,9 +31,7 @@ msgstr "Apfel"
 msgid ""
 "Are you sure you want to remove your reaction? You won't be able to add it "
 "back later."
-msgstr ""
-"Bist du sicher, dass du deine Reaktion entfernen willst? Du kannst später "
-"keine mehr hinzufügen."
+msgstr "Bist du sicher, dass du deine Reaktion entfernen willst? Du kannst sie später nicht wieder hinzufügen."
 
 #: includes/class-emoji-reaction.php:240
 msgid "blueberries"
@@ -46,7 +42,6 @@ msgid "clapping hands"
 msgstr "Klatschende Hände"
 
 #. Author of the plugin
-#, fuzzy
 msgid "Digital Open Learning Lab"
 msgstr "Digital Open Learning Lab"
 
@@ -56,7 +51,7 @@ msgstr "Emoji-Reaktion"
 
 #: public/class-emoji-reaction-public.php:280
 msgid "Emoji reactions"
-msgstr "Emoji Reaktionen"
+msgstr "Emoji-Reaktionen"
 
 #: includes/class-emoji-reaction.php:234
 msgid "fire"
@@ -71,12 +66,10 @@ msgid "heart"
 msgstr "Herz"
 
 #. URI of the plugin
-#, fuzzy
 msgid "https://github.com/dol-lab/emoji-reaction"
 msgstr "https://github.com/dol-lab/emoji-reaction"
 
 #. Author URI of the plugin
-#, fuzzy
 msgid "https://spaces.kisd.de"
 msgstr "https://spaces.kisd.de"
 
@@ -85,7 +78,6 @@ msgid "hundred points"
 msgstr "hundert Punkte"
 
 #: admin/class-emoji-reaction-admin.php:74
-#, fuzzy
 msgid "Invalid request."
 msgstr "Ungültige Anfrage."
 
@@ -94,20 +86,18 @@ msgid "laugh"
 msgstr "Lachen"
 
 #: includes/class-emoji-reaction-chart.php:160
-#, fuzzy
 msgid "Loading chart..."
-msgstr "Tabelle laden..."
+msgstr "Diagramm wird geladen…"
 
 #: public/class-emoji-reaction-public.php:108
 msgid "Loading..."
-msgstr "Laden..."
+msgstr "Wird geladen…"
 
 #: includes/class-emoji-reaction-chart.php:156
 msgid "No post ID available for chart."
 msgstr "Keine Post-ID für das Diagramm verfügbar."
 
 #: includes/class-emoji-reaction-chart.php:315
-#, fuzzy
 msgid "No reactions yet"
 msgstr "Noch keine Reaktionen"
 
@@ -116,12 +106,10 @@ msgid "orange"
 msgstr "Orange"
 
 #: admin/class-emoji-reaction-admin.php:88
-#, fuzzy
 msgid "Post not found."
 msgstr "Beitrag nicht gefunden."
 
 #: includes/class-emoji-reaction-chart.php:323
-#, fuzzy
 msgid "Reactions"
 msgstr "Reaktionen"
 
@@ -134,7 +122,6 @@ msgid "sad face"
 msgstr "trauriges Gesicht"
 
 #: admin/class-emoji-reaction-admin.php:82
-#, fuzzy
 msgid "Security check failed."
 msgstr "Sicherheitsprüfung fehlgeschlagen."
 
@@ -183,7 +170,7 @@ msgstr "Du hast nicht die Berechtigung, diesen Beitrag zu bearbeiten."
 
 #. %s: emoji that was removed
 #: public/class-emoji-reaction-public.php:425
-#, fuzzy, php-format
+#, php-format
 msgid ""
 "Your oldest reaction (%s) was automatically removed to stay within the limit."
 msgstr ""
@@ -191,12 +178,10 @@ msgstr ""
 "zu überschreiten."
 
 #: public/class-emoji-reaction-public.php:386
-#, fuzzy
 msgid "Your reaction could not be removed."
 msgstr "Deine Reaktion konnte nicht entfernt werden."
 
 #: public/class-emoji-reaction-public.php:390
-#, fuzzy
 msgid "Your reaction could not be saved."
 msgstr "Deine Reaktion konnte nicht gespeichert werden."
 
@@ -272,3 +257,7 @@ msgstr "erhobene Hand"
 
 msgid "four leaf clover"
 msgstr "Kleeblatt"
+
+#: public/class-emoji-reaction-public.php
+msgid "Sorry, you do not have permission to react to this content."
+msgstr "Du darfst auf diesen Inhalt leider nicht reagieren."
